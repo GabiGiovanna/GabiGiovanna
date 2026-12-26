@@ -4,9 +4,17 @@
 
 ## Sobre mim
 
-Engenheira de Software Trainee na LEVTY, com experiência em desenvolvimento web, sistemas corporativos e programação assistida por IA generativa.
+Engenheira de Software Trainee na LEVTY, com experiência em desenvolvimento de aplicações web, sistemas corporativos e desenvolvimento assistido por IA generativa.
 
-Graduanda em Análise e Desenvolvimento de Sistemas pela UNA.
+Interesse em engenharia de software, arquitetura de sistemas e inteligência artificial.
+
+## Formação acadêmica
+
+- **Análise e Desenvolvimento de Sistemas — UNA**  
+  Previsão de conclusão: 1º semestre de 2027.
+
+- **Técnico em Informática — Colégio Cotemig**  
+  2021 – 2023.
 
 ## Tecnologias e ferramentas
 
